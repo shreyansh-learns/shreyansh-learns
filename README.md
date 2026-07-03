@@ -26,7 +26,7 @@ GitHub Mastery          ░░░░░░░░░░░░░░░░░░�
 JavaScript Mastery      ░░░░░░░░░░░░░░░░░░░░   0%
 React Mastery           ░░░░░░░░░░░░░░░░░░░░   0%
 Full Stack Roadmaps     ░░░░░░░░░░░░░░░░░░░░   0%
-AI Engineering  ░░░░░░░░░░░░░░░░░░░░   0%
+AI Engineering          ░░░░░░░░░░░░░░░░░░░░   0%
 ```
 
 <br>
@@ -107,9 +107,6 @@ Practice
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shreyansh-learns&show_icons=true&theme=transparent&hide_border=true&cache_seconds=1800" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyansh-learns&layout=compact&theme=transparent&hide_border=true&cache_seconds=1800" width="35%" />
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyansh-learns&theme=transparent&hide_border=true" width="49%" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shreyansh-learns&theme=github-dark&hide_border=true" width="90%" />
@@ -134,11 +131,19 @@ Practice
 
 <br>
 
-## Connect
+### Connect
 
-- GitHub: [@shreyansh-learns](https://github.com/shreyansh-learns)
-- Instagram: [@shreyanshlearns](https://instagram.com/shreyanshlearns)
-- Email: [hello.shreyanshlearns@gmail.com](mailto:hello.shreyanshlearns@gmail.com)
+<a href="https://github.com/shreyansh-learns">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+</a>
+
+<a href="https://instagram.com/shreyanshlearns">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white">
+</a>
+
+<a href="mailto:hello.shreyanshlearns@gmail.com">
+<img src="https://img.shields.io/badge/Email-4285F4?style=flat-square&logo=gmail&logoColor=white">
+</a>
 
 ---
 
