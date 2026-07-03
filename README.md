@@ -15,7 +15,7 @@ One breakthrough.
 [![Website](https://img.shields.io/badge/Website-Coming_Soon-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/shreyansh-learns)
 
 </div>
-
+Currently building open educational resources for aspiring software engineers.
 <br>
 
 ## Current Focus
@@ -26,7 +26,7 @@ GitHub Mastery          ░░░░░░░░░░░░░░░░░░�
 JavaScript Mastery      ░░░░░░░░░░░░░░░░░░░░   0%
 React Mastery           ░░░░░░░░░░░░░░░░░░░░   0%
 Full Stack Roadmaps     ░░░░░░░░░░░░░░░░░░░░   0%
-AI Developer Education  ░░░░░░░░░░░░░░░░░░░░   0%
+AI Engineering  ░░░░░░░░░░░░░░░░░░░░   0%
 ```
 
 <br>
@@ -48,11 +48,11 @@ AI Developer Education  ░░░░░░░░░░░░░░░░░░�
 
 | Repository | Description |
 |---|---|
-| [shreyanshlearns-website](https://github.com/shreyansh-learns) | Official ShreyanshLearns platform |
-| [git-fundamentals](https://github.com/shreyansh-learns) | Beginner-first Git curriculum |
-| [carousel-assets](https://github.com/shreyansh-learns) | Design source for Instagram carousels |
-| [learning-resources](https://github.com/shreyansh-learns) | Curated references and guides |
-| [starter-kits](https://github.com/shreyansh-learns) | Project templates for learners |
+| [shreyanshlearns-website](https://github.com/shreyansh-learns/shreyanshlearns-website) | Official ShreyanshLearns platform |
+| [git-fundamentals](https://github.com/shreyansh-learns/git-fundamentals) | Beginner-first Git curriculum |
+| [carousel-assets](https://github.com/shreyansh-learns/carousel-assets) | Design source for Instagram carousels |
+| [learning-resources](https://github.com/shreyansh-learns/learning-resources) | Curated references and guides |
+| [starter-kits](https://github.com/shreyansh-learns/starter-kits) | Project templates for learners |
 
 <br>
 
@@ -60,27 +60,19 @@ AI Developer Education  ░░░░░░░░░░░░░░░░░░�
 
 Every lesson follows the same framework:
 
+```text
 Problem
-
-↓
-
+    ↓
 Analogy
-
-↓
-
+    ↓
 Concept
-
-↓
-
+    ↓
 Real Example
-
-↓
-
+    ↓
 Summary
-
-↓
-
+    ↓
 Practice
+```
 
 <br>
 
@@ -115,8 +107,8 @@ Practice
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shreyansh-learns&show_icons=true&theme=transparent&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyansh-learns&layout=compact&theme=transparent&hide_border=true" width="35%" />
+<img src="https://github-readme-stats.vercel.app/api?username=shreyansh-learns&show_icons=true&theme=transparent&hide_border=true&cache_seconds=1800" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyansh-learns&layout=compact&theme=transparent&hide_border=true&cache_seconds=1800" width="35%" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyansh-learns&theme=transparent&hide_border=true" width="49%" />
 
@@ -144,11 +136,10 @@ Practice
 
 ## Connect
 
-- GitHub: https://github.com/shreyansh-learns
-- Instagram: https://instagram.com/shreyanshlearns
-- Email: hello.shreyanshlearns@gmail.com
+- GitHub: [@shreyansh-learns](https://github.com/shreyansh-learns)
+- Instagram: [@shreyanshlearns](https://instagram.com/shreyanshlearns)
+- Email: [hello.shreyanshlearns@gmail.com](mailto:hello.shreyanshlearns@gmail.com)
 
-<br>
 ---
 
 ### ShreyanshLearns
